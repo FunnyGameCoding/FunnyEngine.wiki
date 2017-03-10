@@ -24,4 +24,5 @@ Welcome to the FunnyEngine wiki!
 * The project using CMake as build tool
 * This engine uses *.ini as configuration files
 * use sce_vectormath as the math library
+* use EA STL as the stl library
 
