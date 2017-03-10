@@ -6,6 +6,7 @@ Welcome to the FunnyEngine wiki!
 
 * This engine should be multithreaded
 * This engine is component based engine.
+* This engine is job system based
 * This engine is implemented with C++11
 * This engine uses native thread of C++11 
 * This engine uses DX11/DX12/Vulkan as graphic API
