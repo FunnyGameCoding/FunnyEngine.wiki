@@ -1,7 +1,5 @@
 Welcome to the FunnyEngine wiki!
 
-Welcome to the FunnyEngine wiki!
-
 # TTD
 
 * This engine should be multithreaded
