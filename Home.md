@@ -23,4 +23,5 @@ Welcome to the FunnyEngine wiki!
 * This engine uses *.ini as configuration files
 * use sce_vectormath as the math library
 * use EA STL as the stl library
+* use TCMalloc for memory allocation
 
